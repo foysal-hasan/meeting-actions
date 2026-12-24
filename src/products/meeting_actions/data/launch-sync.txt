@@ -1,0 +1,12 @@
+[00:00:05] Maya Chen: Thanks for joining. This is a synthetic sample transcript about the clinic booking launch.
+[00:00:20] Tom Alvarez: I'll be honest, the reminder texts are still flaky.
+[00:00:31] Maya Chen: OK. Tom, can you fix the duplicate reminder bug by Wednesday?
+[00:00:38] Tom Alvarez: Yes, but realistically I'll have it done by Thursday.
+[00:00:47] Priya Nair: I'll send the updated consent form to the clinic managers tomorrow.
+[00:01:02] Maya Chen: Great. Priya, could you also run the staff training?
+[00:01:09] Priya Nair: Sorry, I'm on leave that week.
+[00:01:15] Maya Chen: Then someone needs to run the staff training before June 19.
+[00:01:26] Tom Alvarez: On hosting, we agreed to stay with the current provider until the contract ends.
+[00:01:40] Maya Chen: If legal signs off, I'll publish the privacy notice by end of month.
+[00:01:52] Priya Nair: The invoice from the print shop is due 3/7, so we should pay it.
+[00:02:05] Maya Chen: Let's go with a soft launch at two clinics first.
